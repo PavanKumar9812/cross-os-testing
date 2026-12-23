@@ -17,4 +17,3 @@ jobs:
     steps:
       - name: Windows tests
         run: echo "Running tests on Windows"
-EOF
